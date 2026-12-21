@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Write Grandpa's one-line text to entry.txt.
 
-Grandpa is replying to his bank's fraud alert: yes, the $4.19 of
-bananas at 6:02 a.m. really was him, and the ice cream is melting
-while the card stays frozen.
+Grandpa is replying to his bank's fraud alert as if it were a
+person: yes, the $4.19 of bananas at 6:02 a.m. really was him, he
+lives dangerously now, and the ice cream is melting while the card
+stays frozen.
 """
 
 import os
